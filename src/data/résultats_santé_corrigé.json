@@ -1,0 +1,2418 @@
+[
+    {
+        "numero": "20242656",
+        "filiere": "MMOB",
+        "psychologie": 9.47,
+        "anatomie_humaine": 3.59,
+        "sante_publique": 5.98,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20242719",
+        "filiere": "MMOA",
+        "psychologie": 11.51,
+        "biologie_cellulaire": 8.53,
+        "anatomie_humaine": 6.77,
+        "sante_publique": null
+    },
+    {
+        "numero": "20250202",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20250563",
+        "filiere": "MMOB",
+        "psychologie": 16.87,
+        "anatomie_humaine": 4.31,
+        "sante_publique": 10.13,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20250621",
+        "filiere": "MMOA",
+        "psychologie": 16.35,
+        "biologie_cellulaire": 12.56,
+        "anatomie_humaine": 7.35,
+        "sante_publique": null
+    },
+    {
+        "numero": "20250770",
+        "filiere": "MMOA",
+        "psychologie": 9.36,
+        "biologie_cellulaire": 5.66,
+        "anatomie_humaine": 3.37,
+        "sante_publique": null
+    },
+    {
+        "numero": "20250895",
+        "filiere": "MMOB",
+        "psychologie": 14.41,
+        "anatomie_humaine": 7.5,
+        "sante_publique": 9.74,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251011",
+        "filiere": "MMOB",
+        "psychologie": 12.45,
+        "anatomie_humaine": 4.37,
+        "sante_publique": 10.56,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251025",
+        "filiere": "MMOB",
+        "psychologie": 7.91,
+        "anatomie_humaine": 3.61,
+        "sante_publique": 3.93,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251086",
+        "filiere": "MMOA",
+        "psychologie": 15.76,
+        "biologie_cellulaire": 8.84,
+        "anatomie_humaine": 6.22,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251147",
+        "filiere": "MMOB",
+        "psychologie": 13.07,
+        "anatomie_humaine": 1.2,
+        "sante_publique": 7.74,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251168",
+        "filiere": "MMOB",
+        "psychologie": 9.02,
+        "anatomie_humaine": 4.28,
+        "sante_publique": 6.62,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251252",
+        "filiere": "MMOB",
+        "psychologie": 6.49,
+        "anatomie_humaine": 7.23,
+        "sante_publique": 8.38,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251259",
+        "filiere": "MMOB",
+        "psychologie": 5.43,
+        "anatomie_humaine": 1.68,
+        "sante_publique": 6.67,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251334",
+        "filiere": "MMOB",
+        "psychologie": 18.73,
+        "anatomie_humaine": 15.73,
+        "sante_publique": 13.38,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251339",
+        "filiere": "MMOA",
+        "psychologie": 9.77,
+        "biologie_cellulaire": 6.71,
+        "anatomie_humaine": 3.61,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251345",
+        "filiere": "MMOB",
+        "psychologie": 15.01,
+        "anatomie_humaine": 7.2,
+        "sante_publique": 10.56,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251374",
+        "filiere": "MMOA",
+        "psychologie": 9.21,
+        "biologie_cellulaire": 10.8,
+        "anatomie_humaine": 10.1,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251417",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251420",
+        "filiere": "MMOA",
+        "psychologie": 10.5,
+        "biologie_cellulaire": 8.46,
+        "anatomie_humaine": 6.07,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251461",
+        "filiere": "MMOB",
+        "psychologie": 14.93,
+        "anatomie_humaine": 10.67,
+        "sante_publique": 12.14,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251463",
+        "filiere": "MMOB",
+        "psychologie": 14.6,
+        "anatomie_humaine": 4.27,
+        "sante_publique": 9.23,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251483",
+        "filiere": "MMOB",
+        "psychologie": 7.5,
+        "anatomie_humaine": 4.76,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251518",
+        "filiere": "MMOB",
+        "psychologie": 14.83,
+        "anatomie_humaine": 14.2,
+        "sante_publique": 13.59,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251619",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251726",
+        "filiere": "MMOB",
+        "psychologie": 12.99,
+        "anatomie_humaine": 7.82,
+        "sante_publique": 12.44,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251732",
+        "filiere": "MMOB",
+        "psychologie": 15.84,
+        "anatomie_humaine": 15.03,
+        "sante_publique": 10.47,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251755",
+        "filiere": "MMOB",
+        "psychologie": 13.44,
+        "anatomie_humaine": 10.74,
+        "sante_publique": 13.46,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251758",
+        "filiere": "MMOA",
+        "psychologie": 13.06,
+        "biologie_cellulaire": 9.49,
+        "anatomie_humaine": 6.19,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251818",
+        "filiere": "MMOB",
+        "psychologie": 10.92,
+        "anatomie_humaine": 2.31,
+        "sante_publique": 9.06,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251825",
+        "filiere": "MMOA",
+        "psychologie": 5.04,
+        "biologie_cellulaire": 4.29,
+        "anatomie_humaine": 1.73,
+        "sante_publique": null
+    },
+    {
+        "numero": "20251856",
+        "filiere": "MMOB",
+        "psychologie": 9.28,
+        "anatomie_humaine": 6,
+        "sante_publique": 6.28,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251869",
+        "filiere": "MMOB",
+        "psychologie": 7.95,
+        "anatomie_humaine": 4.16,
+        "sante_publique": 8.55,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251915",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251942",
+        "filiere": "MMOB",
+        "psychologie": 10.11,
+        "anatomie_humaine": 3.92,
+        "sante_publique": 8.97,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20251968",
+        "filiere": "MMOB",
+        "psychologie": 9.27,
+        "anatomie_humaine": 4,
+        "sante_publique": 9.44,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252099",
+        "filiere": "MMOA",
+        "psychologie": 7.7,
+        "biologie_cellulaire": 7.79,
+        "anatomie_humaine": 3.18,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252267",
+        "filiere": "MMOB",
+        "psychologie": 6.88,
+        "anatomie_humaine": 2.28,
+        "sante_publique": 4.36,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252306",
+        "filiere": "MMOA",
+        "psychologie": 9.32,
+        "biologie_cellulaire": 6.06,
+        "anatomie_humaine": 1.72,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252343",
+        "filiere": "MMOA",
+        "psychologie": 17,
+        "biologie_cellulaire": 16.49,
+        "anatomie_humaine": 12.3,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252365",
+        "filiere": "MMOB",
+        "psychologie": 8.06,
+        "anatomie_humaine": 3.15,
+        "sante_publique": 5.47,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252381",
+        "filiere": "MMOA",
+        "psychologie": 9.74,
+        "biologie_cellulaire": 7.04,
+        "anatomie_humaine": 2.75,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252406",
+        "filiere": "MMOB",
+        "psychologie": 9.07,
+        "anatomie_humaine": 1.67,
+        "sante_publique": 7.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252417",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252427",
+        "filiere": "MMOB",
+        "psychologie": 10.95,
+        "anatomie_humaine": 3.98,
+        "sante_publique": 10.26,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252450",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252485",
+        "filiere": "MMOB",
+        "psychologie": 10,
+        "anatomie_humaine": 5.23,
+        "sante_publique": 8.55,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252551",
+        "filiere": "MMOA",
+        "psychologie": 11.07,
+        "biologie_cellulaire": 9,
+        "anatomie_humaine": 4.28,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252644",
+        "filiere": "MMOA",
+        "psychologie": 6.58,
+        "biologie_cellulaire": 5.29,
+        "anatomie_humaine": 2.08,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252651",
+        "filiere": "MMOA",
+        "psychologie": 10,
+        "biologie_cellulaire": 7.84,
+        "anatomie_humaine": 2.56,
+        "sante_publique": null
+    },
+    {
+        "numero": "20252751",
+        "filiere": "MMOB",
+        "psychologie": 6.92,
+        "anatomie_humaine": 2.16,
+        "sante_publique": 4.87,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20252943",
+        "filiere": "MMOA",
+        "psychologie": 7.08,
+        "biologie_cellulaire": 7.93,
+        "anatomie_humaine": 3.17,
+        "sante_publique": null
+    },
+    {
+        "numero": "20253094",
+        "filiere": "MMOA",
+        "psychologie": 6.15,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "20253173",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20253270",
+        "filiere": "MMOB",
+        "psychologie": 12.92,
+        "anatomie_humaine": 10.84,
+        "sante_publique": 9.02,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20253318",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "20253861",
+        "filiere": "MMOB",
+        "psychologie": 6.35,
+        "anatomie_humaine": 2.54,
+        "sante_publique": 5.17,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "20909047",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22004488",
+        "filiere": "MMOA",
+        "psychologie": 9.36,
+        "biologie_cellulaire": 7.24,
+        "anatomie_humaine": 5.12,
+        "sante_publique": null
+    },
+    {
+        "numero": "22016662",
+        "filiere": "MMOA",
+        "psychologie": 12.12,
+        "biologie_cellulaire": 9.03,
+        "anatomie_humaine": 5.71,
+        "sante_publique": null
+    },
+    {
+        "numero": "22104148",
+        "filiere": "MMOA",
+        "psychologie": 12.8,
+        "biologie_cellulaire": 15,
+        "anatomie_humaine": 12.96,
+        "sante_publique": null
+    },
+    {
+        "numero": "22104306",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22110309",
+        "filiere": "MMOA",
+        "psychologie": 11.01,
+        "biologie_cellulaire": 5.58,
+        "anatomie_humaine": 3.88,
+        "sante_publique": null
+    },
+    {
+        "numero": "22203240",
+        "filiere": "MMOA",
+        "psychologie": 6.57,
+        "biologie_cellulaire": 8.12,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22306367",
+        "filiere": "MMOA",
+        "psychologie": 4.86,
+        "biologie_cellulaire": 5.7,
+        "anatomie_humaine": 1.85,
+        "sante_publique": null
+    },
+    {
+        "numero": "22404549",
+        "filiere": "MMOA",
+        "psychologie": 15,
+        "biologie_cellulaire": 6.31,
+        "anatomie_humaine": 8.31,
+        "sante_publique": null
+    },
+    {
+        "numero": "22411709",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22411840",
+        "filiere": "MMOA",
+        "psychologie": 6.52,
+        "biologie_cellulaire": 7.42,
+        "anatomie_humaine": 2.24,
+        "sante_publique": null
+    },
+    {
+        "numero": "22412592",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22412870",
+        "filiere": "MMOB",
+        "psychologie": 14.13,
+        "anatomie_humaine": 5.44,
+        "sante_publique": 11.11,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22415312",
+        "filiere": "MMOA",
+        "psychologie": 12.07,
+        "biologie_cellulaire": 15.45,
+        "anatomie_humaine": 4.57,
+        "sante_publique": null
+    },
+    {
+        "numero": "22500671",
+        "filiere": "MMOA",
+        "psychologie": 16.28,
+        "biologie_cellulaire": 11.34,
+        "anatomie_humaine": 11.83,
+        "sante_publique": null
+    },
+    {
+        "numero": "22500772",
+        "filiere": "MMOA",
+        "psychologie": 12.67,
+        "biologie_cellulaire": 9.34,
+        "anatomie_humaine": 6.67,
+        "sante_publique": null
+    },
+    {
+        "numero": "22500870",
+        "filiere": "MMOB",
+        "psychologie": 10.15,
+        "anatomie_humaine": 7.66,
+        "sante_publique": 9.02,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501005",
+        "filiere": "MMOB",
+        "psychologie": 13.17,
+        "anatomie_humaine": 10,
+        "sante_publique": 10.6,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501047",
+        "filiere": "MMOB",
+        "psychologie": 11.77,
+        "anatomie_humaine": 6.06,
+        "sante_publique": 11.75,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501093",
+        "filiere": "MMOA",
+        "psychologie": 16.33,
+        "biologie_cellulaire": 13.1,
+        "anatomie_humaine": 15.48,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501183",
+        "filiere": "MMOA",
+        "psychologie": 14.26,
+        "biologie_cellulaire": 12.93,
+        "anatomie_humaine": 10.61,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501240",
+        "filiere": "MMOA",
+        "psychologie": 17.4,
+        "biologie_cellulaire": 6.67,
+        "anatomie_humaine": 4.9,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501363",
+        "filiere": "MMOB",
+        "psychologie": 15.59,
+        "anatomie_humaine": 13.8,
+        "sante_publique": 14.44,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501366",
+        "filiere": "MMOA",
+        "psychologie": 13.99,
+        "biologie_cellulaire": 11.11,
+        "anatomie_humaine": 4.42,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501398",
+        "filiere": "MMOB",
+        "psychologie": 18.17,
+        "anatomie_humaine": 15.38,
+        "sante_publique": 14.1,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501448",
+        "filiere": "MMOA",
+        "psychologie": 14.15,
+        "biologie_cellulaire": 8.29,
+        "anatomie_humaine": 5.84,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501520",
+        "filiere": "MMOA",
+        "psychologie": 10.65,
+        "biologie_cellulaire": 9.56,
+        "anatomie_humaine": 2.6,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501537",
+        "filiere": "MMOA",
+        "psychologie": 13.68,
+        "biologie_cellulaire": 8.13,
+        "anatomie_humaine": 5.98,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501659",
+        "filiere": "MMOA",
+        "psychologie": 7.47,
+        "biologie_cellulaire": 7.15,
+        "anatomie_humaine": 4.3,
+        "sante_publique": null
+    },
+    {
+        "numero": "22501691",
+        "filiere": "MMOB",
+        "psychologie": 8.56,
+        "anatomie_humaine": 5.6,
+        "sante_publique": 9.1,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501730",
+        "filiere": "MMOB",
+        "psychologie": 15.33,
+        "anatomie_humaine": 11.2,
+        "sante_publique": 11.41,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22501812",
+        "filiere": "MMOA",
+        "psychologie": 6.47,
+        "biologie_cellulaire": 7.32,
+        "anatomie_humaine": 5.48,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502099",
+        "filiere": "MMOB",
+        "psychologie": 6.49,
+        "anatomie_humaine": 2.24,
+        "sante_publique": 5.94,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22502417",
+        "filiere": "MMOA",
+        "psychologie": 13.29,
+        "biologie_cellulaire": 10.23,
+        "anatomie_humaine": 5.36,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502469",
+        "filiere": "MMOA",
+        "psychologie": 9.17,
+        "biologie_cellulaire": 8.16,
+        "anatomie_humaine": 6.35,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502480",
+        "filiere": "MMOA",
+        "psychologie": 10,
+        "biologie_cellulaire": 7.38,
+        "anatomie_humaine": 1.46,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502653",
+        "filiere": "MMOA",
+        "psychologie": 6.76,
+        "biologie_cellulaire": 5.26,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502848",
+        "filiere": "MMOA",
+        "psychologie": 11.56,
+        "biologie_cellulaire": 8.55,
+        "anatomie_humaine": 5.96,
+        "sante_publique": null
+    },
+    {
+        "numero": "22502877",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22502973",
+        "filiere": "MMOB",
+        "psychologie": 12.64,
+        "anatomie_humaine": 2.6,
+        "sante_publique": 8.21,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503095",
+        "filiere": "MMOA",
+        "psychologie": 8.4,
+        "biologie_cellulaire": 7.98,
+        "anatomie_humaine": 5.46,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503152",
+        "filiere": "MMOA",
+        "psychologie": 14.15,
+        "biologie_cellulaire": 12.36,
+        "anatomie_humaine": 9.38,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503177",
+        "filiere": "MMOA",
+        "psychologie": 17.33,
+        "biologie_cellulaire": 13.85,
+        "anatomie_humaine": 14.16,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503227",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503321",
+        "filiere": "MMOB",
+        "psychologie": 9.76,
+        "anatomie_humaine": 3.08,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503429",
+        "filiere": "MMOB",
+        "psychologie": 15.72,
+        "anatomie_humaine": 11.94,
+        "sante_publique": 10.13,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503531",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503535",
+        "filiere": "MMOB",
+        "psychologie": 8.44,
+        "anatomie_humaine": 2.77,
+        "sante_publique": 8.5,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503674",
+        "filiere": "MMOA",
+        "psychologie": 18.53,
+        "biologie_cellulaire": 15.78,
+        "anatomie_humaine": 18.05,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503687",
+        "filiere": "MMOA",
+        "psychologie": 11.65,
+        "biologie_cellulaire": 9.3,
+        "anatomie_humaine": 6.73,
+        "sante_publique": null
+    },
+    {
+        "numero": "22503693",
+        "filiere": "MMOB",
+        "psychologie": 8.54,
+        "anatomie_humaine": 3.15,
+        "sante_publique": 7.56,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503780",
+        "filiere": "MMOB",
+        "psychologie": 11.98,
+        "anatomie_humaine": 5.79,
+        "sante_publique": 8.85,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22503919",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504083",
+        "filiere": "MMOB",
+        "psychologie": 7.5,
+        "anatomie_humaine": 3.55,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504306",
+        "filiere": "MMOB",
+        "psychologie": 11.26,
+        "anatomie_humaine": 4.23,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504381",
+        "filiere": "MMOB",
+        "psychologie": 8.37,
+        "anatomie_humaine": 4.26,
+        "sante_publique": 6.71,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504476",
+        "filiere": "MMOB",
+        "psychologie": 14.6,
+        "anatomie_humaine": 14.09,
+        "sante_publique": 13.89,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504490",
+        "filiere": "MMOA",
+        "psychologie": 9.31,
+        "biologie_cellulaire": 7.47,
+        "anatomie_humaine": 3.65,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504495",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504529",
+        "filiere": "MMOA",
+        "psychologie": 14.67,
+        "biologie_cellulaire": 13.21,
+        "anatomie_humaine": 14.68,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504567",
+        "filiere": "MMOA",
+        "psychologie": 18.11,
+        "biologie_cellulaire": 17.03,
+        "anatomie_humaine": 17.74,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504653",
+        "filiere": "MMOB",
+        "psychologie": 12.29,
+        "anatomie_humaine": 2.94,
+        "sante_publique": 6.92,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504658",
+        "filiere": "MMOB",
+        "psychologie": 8.32,
+        "anatomie_humaine": 2.51,
+        "sante_publique": 5.73,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504688",
+        "filiere": "MMOA",
+        "psychologie": 16.77,
+        "biologie_cellulaire": 12.55,
+        "anatomie_humaine": 13.39,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504700",
+        "filiere": "MMOA",
+        "psychologie": 16.44,
+        "biologie_cellulaire": 11.83,
+        "anatomie_humaine": 7.42,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504708",
+        "filiere": "MMOB",
+        "psychologie": 12.76,
+        "anatomie_humaine": 8.53,
+        "sante_publique": 10.77,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504728",
+        "filiere": "MMOB",
+        "psychologie": 11.62,
+        "anatomie_humaine": 5.13,
+        "sante_publique": 9.36,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504745",
+        "filiere": "MMOB",
+        "psychologie": 10.9,
+        "anatomie_humaine": 4.02,
+        "sante_publique": 7.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504751",
+        "filiere": "MMOB",
+        "psychologie": 13.69,
+        "anatomie_humaine": 9.38,
+        "sante_publique": 11.58,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504760",
+        "filiere": "MMOA",
+        "psychologie": 15.51,
+        "biologie_cellulaire": 13.04,
+        "anatomie_humaine": 12.1,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504766",
+        "filiere": "MMOA",
+        "psychologie": 7.88,
+        "biologie_cellulaire": 8.46,
+        "anatomie_humaine": 2.75,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504898",
+        "filiere": "MMOB",
+        "psychologie": 10.77,
+        "anatomie_humaine": 7.28,
+        "sante_publique": 8.76,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22504968",
+        "filiere": "MMOA",
+        "psychologie": 8.37,
+        "biologie_cellulaire": 6.76,
+        "anatomie_humaine": 2.85,
+        "sante_publique": null
+    },
+    {
+        "numero": "22504977",
+        "filiere": "MMOA",
+        "psychologie": 7.27,
+        "biologie_cellulaire": 9.11,
+        "anatomie_humaine": 6.23,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505004",
+        "filiere": "MMOB",
+        "psychologie": 16.59,
+        "anatomie_humaine": 14.64,
+        "sante_publique": 15.17,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505017",
+        "filiere": "MMOA",
+        "psychologie": 10.24,
+        "biologie_cellulaire": 7.23,
+        "anatomie_humaine": 4.78,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505022",
+        "filiere": "MMOB",
+        "psychologie": 11.9,
+        "anatomie_humaine": 2.96,
+        "sante_publique": 7.22,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505087",
+        "filiere": "MMOA",
+        "psychologie": 10,
+        "biologie_cellulaire": 6.14,
+        "anatomie_humaine": 3.22,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505106",
+        "filiere": "MMOA",
+        "psychologie": 13.94,
+        "biologie_cellulaire": 8.96,
+        "anatomie_humaine": 5.35,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505187",
+        "filiere": "MMOA",
+        "psychologie": 14,
+        "biologie_cellulaire": 9.66,
+        "anatomie_humaine": 6.35,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505198",
+        "filiere": "MMOB",
+        "psychologie": 4.52,
+        "anatomie_humaine": 3.16,
+        "sante_publique": 4.96,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505250",
+        "filiere": "MMOA",
+        "psychologie": 6.98,
+        "biologie_cellulaire": 6.97,
+        "anatomie_humaine": 3.63,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505317",
+        "filiere": "MMOB",
+        "psychologie": 10,
+        "anatomie_humaine": 6.56,
+        "sante_publique": 12.44,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505452",
+        "filiere": "MMOA",
+        "psychologie": 8.77,
+        "biologie_cellulaire": 11.58,
+        "anatomie_humaine": 6.09,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505461",
+        "filiere": "MMOA",
+        "psychologie": 17.4,
+        "biologie_cellulaire": 15,
+        "anatomie_humaine": 12.18,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505506",
+        "filiere": "MMOB",
+        "psychologie": 14.68,
+        "anatomie_humaine": 8.15,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505520",
+        "filiere": "MMOA",
+        "psychologie": 11.37,
+        "biologie_cellulaire": 6.66,
+        "anatomie_humaine": 2.86,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505535",
+        "filiere": "MMOA",
+        "psychologie": 13.56,
+        "biologie_cellulaire": 14.06,
+        "anatomie_humaine": 15.91,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505577",
+        "filiere": "MMOB",
+        "psychologie": 15.49,
+        "anatomie_humaine": 15.96,
+        "sante_publique": 16.07,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505602",
+        "filiere": "MMOA",
+        "psychologie": 10.15,
+        "biologie_cellulaire": 8.08,
+        "anatomie_humaine": 3.58,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505616",
+        "filiere": "MMOB",
+        "psychologie": 8.36,
+        "anatomie_humaine": 3.16,
+        "sante_publique": 7.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505699",
+        "filiere": "MMOA",
+        "psychologie": 11.67,
+        "biologie_cellulaire": 9.36,
+        "anatomie_humaine": 3.07,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505703",
+        "filiere": "MMOA",
+        "psychologie": 9.06,
+        "biologie_cellulaire": 7.1,
+        "anatomie_humaine": 4.01,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505724",
+        "filiere": "MMOB",
+        "psychologie": 12.17,
+        "anatomie_humaine": 5.95,
+        "sante_publique": 8.29,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505763",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505769",
+        "filiere": "MMOA",
+        "psychologie": 10.49,
+        "biologie_cellulaire": 14.1,
+        "anatomie_humaine": 13.97,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505770",
+        "filiere": "MMOB",
+        "psychologie": 8.57,
+        "anatomie_humaine": 3.63,
+        "sante_publique": 9.62,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505778",
+        "filiere": "MMOA",
+        "psychologie": 10.72,
+        "biologie_cellulaire": 9.43,
+        "anatomie_humaine": 5.14,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505789",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505799",
+        "filiere": "MMOB",
+        "psychologie": 16.91,
+        "anatomie_humaine": 10.8,
+        "sante_publique": 12.35,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505803",
+        "filiere": "MMOA",
+        "psychologie": 15.04,
+        "biologie_cellulaire": 11.7,
+        "anatomie_humaine": 10.06,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505811",
+        "filiere": "MMOA",
+        "psychologie": 10.09,
+        "biologie_cellulaire": 9.25,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505848",
+        "filiere": "MMOA",
+        "psychologie": 16.19,
+        "biologie_cellulaire": 10.9,
+        "anatomie_humaine": 10.77,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505857",
+        "filiere": "MMOB",
+        "psychologie": 14.17,
+        "anatomie_humaine": 10.07,
+        "sante_publique": 9.15,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22505880",
+        "filiere": "MMOA",
+        "psychologie": 17.61,
+        "biologie_cellulaire": 12.71,
+        "anatomie_humaine": 17.2,
+        "sante_publique": null
+    },
+    {
+        "numero": "22505881",
+        "filiere": "MMOB",
+        "psychologie": 11.71,
+        "anatomie_humaine": 7.02,
+        "sante_publique": 12.01,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506008",
+        "filiere": "MMOB",
+        "psychologie": 6.76,
+        "anatomie_humaine": 5.6,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506061",
+        "filiere": "MMOA",
+        "psychologie": 13.13,
+        "biologie_cellulaire": 10,
+        "anatomie_humaine": 5.01,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506062",
+        "filiere": "MMOA",
+        "psychologie": 6.1,
+        "biologie_cellulaire": 7.35,
+        "anatomie_humaine": 3.52,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506084",
+        "filiere": "MMOA",
+        "psychologie": 15.77,
+        "biologie_cellulaire": 10.11,
+        "anatomie_humaine": 10.47,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506110",
+        "filiere": "MMOB",
+        "psychologie": 4.45,
+        "anatomie_humaine": 1.74,
+        "sante_publique": 7.48,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506144",
+        "filiere": "MMOA",
+        "psychologie": 12.45,
+        "biologie_cellulaire": 8.12,
+        "anatomie_humaine": 4.76,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506210",
+        "filiere": "MMOB",
+        "psychologie": 10.26,
+        "anatomie_humaine": 4.1,
+        "sante_publique": 7.65,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506241",
+        "filiere": "MMOB",
+        "psychologie": 7.62,
+        "anatomie_humaine": 1.9,
+        "sante_publique": 5.13,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506252",
+        "filiere": "MMOB",
+        "psychologie": 15.83,
+        "anatomie_humaine": 14.5,
+        "sante_publique": 13.55,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506260",
+        "filiere": "MMOB",
+        "psychologie": 13.83,
+        "anatomie_humaine": 11.54,
+        "sante_publique": 13.85,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506311",
+        "filiere": "MMOB",
+        "psychologie": 6.05,
+        "anatomie_humaine": 2.74,
+        "sante_publique": 6.92,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506322",
+        "filiere": "MMOB",
+        "psychologie": 10,
+        "anatomie_humaine": 5.15,
+        "sante_publique": 12.31,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506329",
+        "filiere": "MMOA",
+        "psychologie": 12.02,
+        "biologie_cellulaire": 10,
+        "anatomie_humaine": 3.49,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506352",
+        "filiere": "MMOB",
+        "psychologie": 18.17,
+        "anatomie_humaine": 14.1,
+        "sante_publique": 13.93,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506362",
+        "filiere": "MMOA",
+        "psychologie": 12.41,
+        "biologie_cellulaire": 8.69,
+        "anatomie_humaine": 8.17,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506388",
+        "filiere": "MMOA",
+        "psychologie": 12.49,
+        "biologie_cellulaire": 11.45,
+        "anatomie_humaine": 6.99,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506422",
+        "filiere": "MMOB",
+        "psychologie": 7.56,
+        "anatomie_humaine": 2.16,
+        "sante_publique": 6.88,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506457",
+        "filiere": "MMOA",
+        "psychologie": 16.13,
+        "biologie_cellulaire": 13.49,
+        "anatomie_humaine": 15.22,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506518",
+        "filiere": "MMOA",
+        "psychologie": 11.42,
+        "biologie_cellulaire": 12.96,
+        "anatomie_humaine": 9.73,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506523",
+        "filiere": "MMOB",
+        "psychologie": 12.44,
+        "anatomie_humaine": 3.01,
+        "sante_publique": 9.66,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506565",
+        "filiere": "MMOB",
+        "psychologie": 9.77,
+        "anatomie_humaine": 4.37,
+        "sante_publique": 7.82,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506574",
+        "filiere": "MMOA",
+        "psychologie": 7.44,
+        "biologie_cellulaire": 10.24,
+        "anatomie_humaine": 6.58,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506591",
+        "filiere": "MMOB",
+        "psychologie": 13.44,
+        "anatomie_humaine": 11.4,
+        "sante_publique": 11.71,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506593",
+        "filiere": "MMOA",
+        "psychologie": 14.04,
+        "biologie_cellulaire": 10.49,
+        "anatomie_humaine": 5.13,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506625",
+        "filiere": "MMOB",
+        "psychologie": 7.32,
+        "anatomie_humaine": 5.72,
+        "sante_publique": 10.38,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506648",
+        "filiere": "MMOB",
+        "psychologie": 8.51,
+        "anatomie_humaine": 4.75,
+        "sante_publique": 7.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22506819",
+        "filiere": "MMOA",
+        "psychologie": 19.27,
+        "biologie_cellulaire": 16.94,
+        "anatomie_humaine": 17.79,
+        "sante_publique": null
+    },
+    {
+        "numero": "22506855",
+        "filiere": "MMOB",
+        "psychologie": 13.36,
+        "anatomie_humaine": null,
+        "sante_publique": 9.19,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507065",
+        "filiere": "MMOB",
+        "psychologie": 8.54,
+        "anatomie_humaine": 5.26,
+        "sante_publique": 6.62,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507083",
+        "filiere": "MMOB",
+        "psychologie": 16.2,
+        "anatomie_humaine": 12.96,
+        "sante_publique": 12.31,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507148",
+        "filiere": "MMOB",
+        "psychologie": 12.84,
+        "anatomie_humaine": 5.95,
+        "sante_publique": 6.88,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507171",
+        "filiere": "MMOB",
+        "psychologie": 16.81,
+        "anatomie_humaine": 17.2,
+        "sante_publique": 12.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507177",
+        "filiere": "MMOB",
+        "psychologie": 13.6,
+        "anatomie_humaine": 9.19,
+        "sante_publique": 12.52,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507224",
+        "filiere": "MMOA",
+        "psychologie": 8.6,
+        "biologie_cellulaire": 7.52,
+        "anatomie_humaine": 2.34,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507245",
+        "filiere": "MMOA",
+        "psychologie": 17.13,
+        "biologie_cellulaire": 17.08,
+        "anatomie_humaine": 19.05,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507343",
+        "filiere": "MMOA",
+        "psychologie": 13,
+        "biologie_cellulaire": 7.45,
+        "anatomie_humaine": 6.33,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507402",
+        "filiere": "MMOB",
+        "psychologie": 6.99,
+        "anatomie_humaine": null,
+        "sante_publique": 8.25,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507416",
+        "filiere": "MMOB",
+        "psychologie": 8.17,
+        "anatomie_humaine": null,
+        "sante_publique": 9.36,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507446",
+        "filiere": "MMOA",
+        "psychologie": 15,
+        "biologie_cellulaire": 14.31,
+        "anatomie_humaine": 10.96,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507481",
+        "filiere": "MMOA",
+        "psychologie": 7.17,
+        "biologie_cellulaire": 7.56,
+        "anatomie_humaine": 2.82,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507537",
+        "filiere": "MMOA",
+        "psychologie": 5.89,
+        "biologie_cellulaire": 8.45,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507588",
+        "filiere": "MMOB",
+        "psychologie": 14.42,
+        "anatomie_humaine": 12.15,
+        "sante_publique": 11.24,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507627",
+        "filiere": "MMOA",
+        "psychologie": 7.05,
+        "biologie_cellulaire": 7.45,
+        "anatomie_humaine": 3.38,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507704",
+        "filiere": "MMOB",
+        "psychologie": 5.75,
+        "anatomie_humaine": null,
+        "sante_publique": 6.97,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507705",
+        "filiere": "MMOA",
+        "psychologie": 15.13,
+        "biologie_cellulaire": 9.52,
+        "anatomie_humaine": 3.58,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507770",
+        "filiere": "MMOA",
+        "psychologie": 11.08,
+        "biologie_cellulaire": 10.05,
+        "anatomie_humaine": 6.79,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507836",
+        "filiere": "MMOB",
+        "psychologie": 15.41,
+        "anatomie_humaine": 12.37,
+        "sante_publique": 13.5,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507889",
+        "filiere": "MMOA",
+        "psychologie": 11.61,
+        "biologie_cellulaire": 9.41,
+        "anatomie_humaine": 4.84,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507916",
+        "filiere": "MMOA",
+        "psychologie": 15.91,
+        "biologie_cellulaire": 18.24,
+        "anatomie_humaine": 14.04,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507934",
+        "filiere": "MMOB",
+        "psychologie": 12.44,
+        "anatomie_humaine": 10.5,
+        "sante_publique": 14.06,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22507939",
+        "filiere": "MMOA",
+        "psychologie": 5.99,
+        "biologie_cellulaire": 8.29,
+        "anatomie_humaine": 3.29,
+        "sante_publique": null
+    },
+    {
+        "numero": "22507952",
+        "filiere": "MMOA",
+        "psychologie": 7.77,
+        "biologie_cellulaire": 5.73,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508012",
+        "filiere": "MMOA",
+        "psychologie": 8.11,
+        "biologie_cellulaire": 5.86,
+        "anatomie_humaine": 4.38,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508029",
+        "filiere": "MMOB",
+        "psychologie": 9.73,
+        "anatomie_humaine": 5.27,
+        "sante_publique": 10.98,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508055",
+        "filiere": "MMOA",
+        "psychologie": 6,
+        "biologie_cellulaire": 4.34,
+        "anatomie_humaine": 2.66,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508089",
+        "filiere": "MMOA",
+        "psychologie": 16.72,
+        "biologie_cellulaire": 9.37,
+        "anatomie_humaine": 9.49,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508361",
+        "filiere": "MMOB",
+        "psychologie": 11.81,
+        "anatomie_humaine": 7.24,
+        "sante_publique": 10.81,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508396",
+        "filiere": "MMOB",
+        "psychologie": 17,
+        "anatomie_humaine": 15.91,
+        "sante_publique": 15.17,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508475",
+        "filiere": "MMOB",
+        "psychologie": 16.37,
+        "anatomie_humaine": 14.76,
+        "sante_publique": 12.56,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508486",
+        "filiere": "MMOA",
+        "psychologie": 10,
+        "biologie_cellulaire": 5.58,
+        "anatomie_humaine": 2.07,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508492",
+        "filiere": "MMOA",
+        "psychologie": 6.3,
+        "biologie_cellulaire": 5.85,
+        "anatomie_humaine": 2.53,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508534",
+        "filiere": "MMOB",
+        "psychologie": 12.72,
+        "anatomie_humaine": 4.62,
+        "sante_publique": 9.74,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508551",
+        "filiere": "MMOA",
+        "psychologie": 4.35,
+        "biologie_cellulaire": 5.22,
+        "anatomie_humaine": 3.7,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508565",
+        "filiere": "MMOA",
+        "psychologie": 10.84,
+        "biologie_cellulaire": 10,
+        "anatomie_humaine": 8.17,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508614",
+        "filiere": "MMOA",
+        "psychologie": 11.39,
+        "biologie_cellulaire": 10,
+        "anatomie_humaine": 4.24,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508719",
+        "filiere": "MMOB",
+        "psychologie": 13.04,
+        "anatomie_humaine": 4.33,
+        "sante_publique": 10,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508738",
+        "filiere": "MMOA",
+        "psychologie": 11.55,
+        "biologie_cellulaire": 15.78,
+        "anatomie_humaine": 11.32,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508750",
+        "filiere": "MMOB",
+        "psychologie": 12.75,
+        "anatomie_humaine": 10.26,
+        "sante_publique": 10.81,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508778",
+        "filiere": "MMOB",
+        "psychologie": 11.56,
+        "anatomie_humaine": 8.61,
+        "sante_publique": 10.98,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508819",
+        "filiere": "MMOA",
+        "psychologie": 11.71,
+        "biologie_cellulaire": 10.93,
+        "anatomie_humaine": 7.76,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508837",
+        "filiere": "MMOA",
+        "psychologie": 7.56,
+        "biologie_cellulaire": 5.75,
+        "anatomie_humaine": 2.27,
+        "sante_publique": null
+    },
+    {
+        "numero": "22508848",
+        "filiere": "MMOB",
+        "psychologie": 7.6,
+        "anatomie_humaine": 11.6,
+        "sante_publique": 10.13,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508911",
+        "filiere": "MMOB",
+        "psychologie": 10.33,
+        "anatomie_humaine": 4.56,
+        "sante_publique": 8.25,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508931",
+        "filiere": "MMOB",
+        "psychologie": 18.87,
+        "anatomie_humaine": 18.29,
+        "sante_publique": 14.53,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22508951",
+        "filiere": "MMOA",
+        "psychologie": 10.05,
+        "biologie_cellulaire": 8.18,
+        "anatomie_humaine": 6.98,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509075",
+        "filiere": "MMOB",
+        "psychologie": 12.26,
+        "anatomie_humaine": 14.17,
+        "sante_publique": 11.32,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509162",
+        "filiere": "MMOA",
+        "psychologie": 16.29,
+        "biologie_cellulaire": 9.33,
+        "anatomie_humaine": 4.75,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509171",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509201",
+        "filiere": "MMOA",
+        "psychologie": 4.75,
+        "biologie_cellulaire": 6.82,
+        "anatomie_humaine": 2.97,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509214",
+        "filiere": "MMOA",
+        "psychologie": 14.53,
+        "biologie_cellulaire": 10.38,
+        "anatomie_humaine": 9.39,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509222",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509253",
+        "filiere": "MMOB",
+        "psychologie": 12.77,
+        "anatomie_humaine": 6.55,
+        "sante_publique": 10.17,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509285",
+        "filiere": "MMOB",
+        "psychologie": 7.29,
+        "anatomie_humaine": 5.22,
+        "sante_publique": 9.36,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509287",
+        "filiere": "MMOA",
+        "psychologie": 7.42,
+        "biologie_cellulaire": 7.56,
+        "anatomie_humaine": 1.67,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509332",
+        "filiere": "MMOA",
+        "psychologie": 8,
+        "biologie_cellulaire": 7.65,
+        "anatomie_humaine": 3.69,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509336",
+        "filiere": "MMOA",
+        "psychologie": 10.83,
+        "biologie_cellulaire": 7.05,
+        "anatomie_humaine": 6.97,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509387",
+        "filiere": "MMOA",
+        "psychologie": 14.49,
+        "biologie_cellulaire": 10.81,
+        "anatomie_humaine": 11.67,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509511",
+        "filiere": "MMOB",
+        "psychologie": 13.83,
+        "anatomie_humaine": 7.04,
+        "sante_publique": 8.76,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509533",
+        "filiere": "MMOB",
+        "psychologie": 7.84,
+        "anatomie_humaine": 2.83,
+        "sante_publique": 7.74,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509559",
+        "filiere": "MMOB",
+        "psychologie": 10.66,
+        "anatomie_humaine": 4.34,
+        "sante_publique": 11.84,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509620",
+        "filiere": "MMOB",
+        "psychologie": 14.23,
+        "anatomie_humaine": 4.67,
+        "sante_publique": 8.21,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509676",
+        "filiere": "MMOA",
+        "psychologie": 17.4,
+        "biologie_cellulaire": 17.66,
+        "anatomie_humaine": 14.99,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509694",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22509702",
+        "filiere": "MMOB",
+        "psychologie": 17.28,
+        "anatomie_humaine": 14.93,
+        "sante_publique": 14.44,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509731",
+        "filiere": "MMOB",
+        "psychologie": 10.86,
+        "anatomie_humaine": 7.54,
+        "sante_publique": 10.6,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509737",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509807",
+        "filiere": "MMOB",
+        "psychologie": 7.76,
+        "anatomie_humaine": 2.91,
+        "sante_publique": 8.25,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509808",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509825",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22509900",
+        "filiere": "MMOB",
+        "psychologie": 6.53,
+        "anatomie_humaine": 3.19,
+        "sante_publique": 9.27,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510075",
+        "filiere": "MMOB",
+        "psychologie": 10.98,
+        "anatomie_humaine": 3.14,
+        "sante_publique": 8.63,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510076",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510129",
+        "filiere": "MMOB",
+        "psychologie": 10.75,
+        "anatomie_humaine": 4.31,
+        "sante_publique": 10.13,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510181",
+        "filiere": "MMOA",
+        "psychologie": 9.44,
+        "biologie_cellulaire": 6.7,
+        "anatomie_humaine": 2.66,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510229",
+        "filiere": "MMOA",
+        "psychologie": 13,
+        "biologie_cellulaire": 14.47,
+        "anatomie_humaine": 12.29,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510235",
+        "filiere": "MMOB",
+        "psychologie": 8.48,
+        "anatomie_humaine": 2.22,
+        "sante_publique": 5.09,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510247",
+        "filiere": "MMOA",
+        "psychologie": 15.2,
+        "biologie_cellulaire": 16.18,
+        "anatomie_humaine": 15.65,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510263",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510337",
+        "filiere": "MMOA",
+        "psychologie": 6.09,
+        "biologie_cellulaire": 7.1,
+        "anatomie_humaine": 2.04,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510352",
+        "filiere": "MMOB",
+        "psychologie": 7.11,
+        "anatomie_humaine": 3.11,
+        "sante_publique": 6.37,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510369",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510395",
+        "filiere": "MMOB",
+        "psychologie": 16.2,
+        "anatomie_humaine": 16.05,
+        "sante_publique": 13.89,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510396",
+        "filiere": "MMOB",
+        "psychologie": 13.19,
+        "anatomie_humaine": 1.71,
+        "sante_publique": 7.99,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22510453",
+        "filiere": "MMOA",
+        "psychologie": 8.32,
+        "biologie_cellulaire": 7.21,
+        "anatomie_humaine": 2.19,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510582",
+        "filiere": "MMOA",
+        "psychologie": 6.97,
+        "biologie_cellulaire": 8.65,
+        "anatomie_humaine": 8.75,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510749",
+        "filiere": "MMOA",
+        "psychologie": 12.85,
+        "biologie_cellulaire": 10,
+        "anatomie_humaine": 4.45,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510982",
+        "filiere": "MMOA",
+        "psychologie": 15.07,
+        "biologie_cellulaire": 16,
+        "anatomie_humaine": 17.96,
+        "sante_publique": null
+    },
+    {
+        "numero": "22510999",
+        "filiere": "MMOA",
+        "psychologie": 8.11,
+        "biologie_cellulaire": 5.56,
+        "anatomie_humaine": 4.16,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511006",
+        "filiere": "MMOB",
+        "psychologie": 9.42,
+        "anatomie_humaine": 3.79,
+        "sante_publique": 6.15,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22511151",
+        "filiere": "MMOA",
+        "psychologie": 8.03,
+        "biologie_cellulaire": 6.82,
+        "anatomie_humaine": 6.89,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511152",
+        "filiere": "MMOA",
+        "psychologie": 16.73,
+        "biologie_cellulaire": 11.68,
+        "anatomie_humaine": 3.62,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511176",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511177",
+        "filiere": "MMOA",
+        "psychologie": 16.53,
+        "biologie_cellulaire": 12.52,
+        "anatomie_humaine": 11.86,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511208",
+        "filiere": "MMOA",
+        "psychologie": 10,
+        "biologie_cellulaire": 9.1,
+        "anatomie_humaine": 3.21,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511220",
+        "filiere": "MMOA",
+        "psychologie": 7.86,
+        "biologie_cellulaire": 4.46,
+        "anatomie_humaine": 2.96,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511260",
+        "filiere": "MMOB",
+        "psychologie": 13.32,
+        "anatomie_humaine": 4.93,
+        "sante_publique": 10.04,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22511392",
+        "filiere": "MMOB",
+        "psychologie": 12.68,
+        "anatomie_humaine": 5.81,
+        "sante_publique": 11.5,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22511566",
+        "filiere": "MMOA",
+        "psychologie": 13.93,
+        "biologie_cellulaire": 11.81,
+        "anatomie_humaine": 8.12,
+        "sante_publique": null
+    },
+    {
+        "numero": "22511803",
+        "filiere": "MMOA",
+        "psychologie": null,
+        "biologie_cellulaire": null,
+        "anatomie_humaine": null,
+        "sante_publique": null
+    },
+    {
+        "numero": "22512111",
+        "filiere": "MMOB",
+        "psychologie": 9.6,
+        "anatomie_humaine": 2.98,
+        "sante_publique": 8.16,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22512118",
+        "filiere": "MMOA",
+        "psychologie": 17.54,
+        "biologie_cellulaire": 8.73,
+        "anatomie_humaine": 8.14,
+        "sante_publique": null
+    },
+    {
+        "numero": "22512339",
+        "filiere": "MMOB",
+        "psychologie": 11.88,
+        "anatomie_humaine": 5.8,
+        "sante_publique": 8.85,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22512633",
+        "filiere": "MMOA",
+        "psychologie": 14.63,
+        "biologie_cellulaire": 6.89,
+        "anatomie_humaine": 3.61,
+        "sante_publique": null
+    },
+    {
+        "numero": "22512734",
+        "filiere": "MMOA",
+        "psychologie": 11.07,
+        "biologie_cellulaire": 10.31,
+        "anatomie_humaine": 6,
+        "sante_publique": null
+    },
+    {
+        "numero": "22512765",
+        "filiere": "MMOA",
+        "psychologie": 11.24,
+        "biologie_cellulaire": 11.15,
+        "anatomie_humaine": 4.19,
+        "sante_publique": null
+    },
+    {
+        "numero": "22512976",
+        "filiere": "MMOB",
+        "psychologie": null,
+        "anatomie_humaine": null,
+        "sante_publique": null,
+        "biologie_cellulaire": null
+    },
+    {
+        "numero": "22513197",
+        "filiere": "MMOA",
+        "psychologie": 8.56,
+        "biologie_cellulaire": 5.59,
+        "anatomie_humaine": 2.74,
+        "sante_publique": null
+    },
+    {
+        "numero": "22513229",
+        "filiere": "MMOA",
+        "psychologie": 7.34,
+        "biologie_cellulaire": 7.07,
+        "anatomie_humaine": 1.35,
+        "sante_publique": null
+    },
+    {
+        "numero": "22513966",
+        "filiere": "MMOA",
+        "psychologie": 7.34,
+        "biologie_cellulaire": 5.58,
+        "anatomie_humaine": 3.36,
+        "sante_publique": null
+    }
+]

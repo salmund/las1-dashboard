@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#3b82f6"/>
+  <text x="256" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="900" font-size="160" fill="white">LAS</text>
+  <text x="256" y="360" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="120" fill="white" opacity="0.8">1</text>
+  <rect x="80" y="400" width="352" height="6" rx="3" fill="white" opacity="0.5"/>
+</svg>
